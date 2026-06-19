@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benchmate"
+version = "0.1.0"
+description = "CLI tool for benchmarking local LLMs via Ollama"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.28.0",
+    "psutil>=5.9.0",
+    "rich>=13.0.0",
+    "pynvml>=11.5.0",
+    "distro>=1.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+benchmate = "benchmate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["benchmate*"]

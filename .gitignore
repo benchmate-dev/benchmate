@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Benchmark output
+results/
+results/pending/
+
+# Env
+.env
+
+# Web app (private — not published to GitHub)
+web/
+
+# Claude Code internal files
+.claude/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
