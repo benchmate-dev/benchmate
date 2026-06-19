@@ -14,7 +14,6 @@ Benchmate measures what actually matters when running LLMs locally: generation s
 
 ## Screenshots
 
-![Benchmate running](docs/screenshot-1.jpeg)
 ![Benchmark results](docs/screenshot-2.jpeg)
 
 ---
