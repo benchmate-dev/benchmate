@@ -148,8 +148,9 @@ def _detect_gpu() -> Optional[GPUInfo]:
     """
     try:
         import warnings
-        warnings.filterwarnings("ignore", category=FutureWarning, module="pynvml")
-        import pynvml
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", FutureWarning)
+            import pynvml
         pynvml.nvmlInit()
         driver_version = pynvml.nvmlSystemGetDriverVersion()
         if isinstance(driver_version, bytes):

@@ -12,6 +12,13 @@ Benchmate measures what actually matters when running LLMs locally: generation s
 
 ---
 
+## Screenshots
+
+![Benchmate running](docs/screenshot-1.jpeg)
+![Benchmark results](docs/screenshot-2.jpeg)
+
+---
+
 ## Features
 
 - **Tokens / second** — measured via Ollama's native `eval_count` / `eval_duration` (no wall-clock hacks)
